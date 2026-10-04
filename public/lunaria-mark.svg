@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <path d="M37 9a23 23 0 1 0 18 36A22 22 0 1 1 37 9Z" fill="#B8325A"/>
-  <path d="M49 10v14M42 17h14" stroke="#B8325A" stroke-width="4" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29"><defs><mask id="m"><rect width="29" height="29" fill="#fff"/><circle cx="23" cy="8" r="14" fill="#000"/></mask></defs><circle cx="14.5" cy="14.5" r="14.5" fill="#B8325A" mask="url(#m)"/></svg>

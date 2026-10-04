@@ -22,14 +22,14 @@ export:
 ---
 
 <div class="slide hero">
-  <header class="meta"><span class="brand"><img src="/lunaria-mark.svg" alt="" />Lunaria</span><span>HackYeah 2026 · ImpactHer</span></header>
+  <header class="meta"><span class="brand"><img src="/lunaria-mark-light.svg" alt="" />Lunaria</span><span>HackYeah 2026 · ImpactHer</span></header>
   <div class="moon moon-a"></div>
   <div class="hero-copy">
     <div class="eyebrow">Technology for Real Change</div>
     <h1>Twój cykl.<br />Twoje dane.<br /><em>Twoje zasady.</em></h1>
     <p class="lead">Prywatny, otwarty kalendarz cyklu z prognozami i udostępnianiem danych na własnych warunkach.</p>
   </div>
-  <div class="phone hero-phone"><img src="/calendar.png" alt="Kalendarz Lunarii" /></div>
+  <img class="mock hero-phone" src="/mock-calendar-tilt.png" alt="Kalendarz Lunarii" />
   <footer class="hero-team"><b>Solvro Londyn</b><span>Konrad Guzek · Kamil Marczak · Michał Gęs · Bartosz Gotowski · Dawid Linek · Dominika Stefaniak</span></footer>
 </div>
 
@@ -37,7 +37,7 @@ export:
 
 <div class="slide problem">
   <header class="meta"><span><i>01</i>Problem</span><span>Lunaria</span></header>
-  <svg class="crescent" viewBox="0 0 64 64"><path d="M37 9a23 23 0 1 0 18 36A22 22 0 1 1 37 9Z" /></svg>
+  <svg class="crescent" viewBox="0 0 29 29"><defs><mask id="crescent-cut"><rect width="29" height="29" fill="#fff" /><circle cx="23" cy="8" r="14" fill="#000" /></mask></defs><circle cx="14.5" cy="14.5" r="14.5" mask="url(#crescent-cut)" /></svg>
   <div class="copy">
     <div class="eyebrow">Dlaczego to ważne</div>
     <h2>Wiedza o własnym cyklu nie powinna kosztować <em>prywatności.</em></h2>
@@ -46,7 +46,7 @@ export:
   <div class="cards three">
     <article><span class="num">01</span><h3>Paywall</h3><p>Analizy i udostępnianie partnerowi tylko w płatnym planie.</p></article>
     <article><span class="num">02</span><h3>Za dużo danych</h3><p>Platforma albo bliska osoba widzi więcej, niż trzeba.</p></article>
-    <article><span class="num">03</span><h3>Brak wyjścia</h3><p>Zero realnej kontroli nad tym, gdzie leżą dane.</p></article>
+    <article><span class="num">03</span><h3>Zamknięcie w aplikacji</h3><p>Vendor lock-in: dane trudno zabrać i przenieść gdzie indziej.</p></article>
   </div>
 </div>
 
@@ -77,7 +77,7 @@ export:
     <div class="tags"><span>prosto</span><span>zrozumiale</span><span>bez oceniania</span></div>
   </div>
   <div class="halo aqua-halo"></div>
-  <div class="phone side-phone"><img src="/calendar.png" alt="Ekran kalendarza" /></div>
+  <img class="mock side-phone" src="/mock-calendar.png" alt="Ekran kalendarza" />
 </div>
 
 ---
@@ -95,7 +95,7 @@ export:
       <li>Połączenie można zakończyć w każdej chwili</li>
     </ul>
   </div>
-  <div class="phone side-phone"><img src="/sharing.png" alt="Ustawienia udostępniania" /></div>
+  <img class="mock side-phone" src="/mock-sharing.png" alt="Ustawienia udostępniania" />
 </div>
 
 ---
@@ -113,14 +113,16 @@ export:
     <b>→</b>
     <div><small>Dane</small><strong>PostgreSQL</strong><span>pod Twoją kontrolą</span></div>
   </div>
-  <ul class="checks grid">
-    <li>Rejestracja i zgody</li>
-    <li>Trwały zapis cyklu</li>
-    <li>Eksport danych do JSON</li>
-    <li>Usuwanie danych i konta</li>
-  </ul>
+  <div class="export">
+    <div class="export-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" /></svg></div>
+    <div>
+      <div class="export-tag">Koniec z vendor lock-in</div>
+      <h3>Twoje dane zawsze możesz zabrać ze sobą.</h3>
+      <p>Jednym przyciskiem pobierasz całą historię w otwartym formacie JSON i przenosisz ją do innej aplikacji, na własny serwer albo po prostu zachowujesz u siebie.</p>
+    </div>
+  </div>
   <div class="halo mauve-halo"></div>
-  <div class="phone side-phone"><img src="/settings.png" alt="Ustawienia Lunarii" /></div>
+  <img class="mock side-phone" src="/mock-settings.png" alt="Ekran Lunarii" />
 </div>
 
 ---
@@ -134,7 +136,7 @@ export:
   <div class="metrics">
     <div><strong>0 zł</strong><span>za podstawowe funkcje i prognozy</span></div>
     <div><strong>100%</strong><span>decyzji o zakresie udostępniania po stronie użytkowniczki</span></div>
-    <div><strong>1 klik</strong><span>do cofnięcia zgody, usunięcia historii lub całego konta</span></div>
+    <div><strong>1 klik</strong><span>do pobrania wszystkich danych, cofnięcia zgody lub usunięcia konta</span></div>
   </div>
   <p class="impact-footer">Więcej sprawczości w codziennym zdrowiu, mniej zależności od modelu subskrypcyjnego.</p>
 </div>
@@ -176,7 +178,7 @@ export:
 ---
 
 <div class="slide closing">
-  <header class="meta"><span class="brand"><img src="/lunaria-mark.svg" alt="" />Lunaria</span><span>Solvro Londyn · HackYeah 2026</span></header>
+  <header class="meta"><span class="brand"><img src="/lunaria-mark-light.svg" alt="" />Lunaria</span><span>Solvro Londyn · HackYeah 2026</span></header>
   <div class="moon moon-d"></div>
   <div class="closing-copy">
     <div class="closing-mark"><img src="/lunaria-mark.svg" alt="Lunaria" /></div>
