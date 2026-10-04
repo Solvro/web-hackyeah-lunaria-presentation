@@ -1,11 +1,30 @@
-# Welcome to [Slidev](https://github.com/slidevjs/slidev)!
+# Prezentacja Lunaria
 
-To start the slide show:
+Prezentacja projektu Lunaria przygotowana na HackYeah 2026 przez zespół Solvro Londyn. Jest zbudowana w [Slidev](https://sli.dev/).
 
-- `npm install`
-- `npm run dev`
-- visit <http://localhost:3030>
+## Uruchomienie
 
-Edit the [slides.md](./slides.md) to see the changes.
+Wymagany jest Node.js oraz npm.
 
-Learn more about Slidev at the [documentation](https://sli.dev/).
+```bash
+git clone https://github.com/Solvro/web-lunaria-presentation.git
+cd web-lunaria-presentation
+npm install
+npm run dev
+```
+
+Przeglądarka otworzy prezentację automatycznie; domyślnie jest dostępna pod `http://localhost:3030`.
+
+## Edycja i eksport
+
+Treść prezentacji znajduje się w [slides.md](slides.md). Aby przygotować PDF, uruchom:
+
+```bash
+npm run export
+```
+
+Wymagany przez eksport Chromium jest zadeklarowany w zależnościach deweloperskich.
+
+## Licencja
+
+Projekt jest udostępniony na licencji [MIT](LICENSE).
