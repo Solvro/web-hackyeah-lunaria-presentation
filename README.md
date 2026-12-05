@@ -7,8 +7,8 @@ Prezentacja projektu Lunaria przygotowana na HackYeah 2026 przez zespół Solvro
 Wymagany jest Node.js oraz npm.
 
 ```bash
-git clone https://github.com/Solvro/web-lunaria-presentation.git
-cd web-lunaria-presentation
+git clone https://github.com/Solvro/web-hackyeah-lunaria-presentation.git
+cd web-hackyeah-lunaria-presentation
 npm install
 npm run dev
 ```
